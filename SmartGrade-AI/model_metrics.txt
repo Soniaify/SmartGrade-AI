@@ -1,0 +1,2 @@
+Regression MSE: 38.14947982045613
+Classification Accuracy: 0.79

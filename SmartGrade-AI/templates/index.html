@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>SmartGrade AI</title>
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/">SmartGrade AI</a>
+                <div>
+                    <a class="btn btn-outline-light" href="/">Home</a>
+                </div>
+        </div>
+    </nav>
+
+<div class="container mt-5">
+
+<div class="card shadow p-4">
+
+<h2 class="text-center mb-4">
+SmartGrade AI – Student Performance Predictor
+</h2>
+
+<form action="/predict" method="post">
+
+<div class="row">
+
+<div class="col-md-6 mb-3">
+<label>Attendance</label>
+<input type="number" name="attendance" class="form-control" required>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Study Hours (per week)</label>
+<input type="number" name="study_hours" class="form-control" required>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Assignment Average (%)</label>
+<input type="number" name="assignment_avg" class="form-control" required>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Midterm Score</label>
+<input type="number" name="midterm_score" class="form-control" required>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Sleep Hours (per day)</label>
+<input type="number" step="0.1" name="sleep_hours" class="form-control" required>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Participation (1–5)</label>
+<input type="number" name="participation" class="form-control" required>
+</div>
+
+</div>
+
+<button type="submit" class="btn btn-primary w-100">
+Predict Student Performance
+</button>
+
+</form>
+
+</div>
+
+</div>
+</body>
+</html>
